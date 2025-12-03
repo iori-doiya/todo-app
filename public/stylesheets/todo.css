@@ -1,0 +1,81 @@
+/* 全体デザイン */
+body {
+    background: #f2f5f7;
+    font-family: "Hiragino Sans", "Segoe UI", sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+}
+
+/* コンテナ */
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    width: 600px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* タイトル */
+h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #333;
+}
+
+/* 追加フォーム */
+.add-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.add-form input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.add-form button {
+    padding: 10px 15px;
+    border: none;
+    background: #0078ff;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.add-form button:hover {
+    background: #005fcc;
+}
+
+/* タスクリスト */
+.todo-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.todo-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px;
+    background: #fafafa;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    align-items: center;
+    border: 1px solid #e5e5e5;
+}
+
+/* 削除ボタン */
+.todo-item form button {
+    background: #ff4747;
+    border: none;
+    padding: 8px 10px;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.todo-item form button:hover {
+    background: #d93636;
+}
